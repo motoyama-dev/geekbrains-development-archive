@@ -13,9 +13,9 @@ This repository preserves coursework, programming exercises, assessment projects
 [![Typing](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=👋+Hi+there!+I'm+Dayiawan!+%20🙏)](https://motoyama.one)
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 ## <p align="center">📚Пройденные курсы GB📚</p>
@@ -35,7 +35,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_2"><h2>Введение в программирование (лекции)</h2></a>
@@ -47,7 +47,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_3"><h2>Введение в программирование (семинары)</h2></a>
@@ -62,7 +62,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_4"><h2>Знакомство с языками программирования</h2></a>
@@ -74,7 +74,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_5"><h2>Знакомство с базами данных</h2></a>
@@ -86,7 +86,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_6"><h2>Итоговая работа по основному блоку</h2></a>
@@ -98,7 +98,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_7"><h2>Знакомство с языком Python</h2></a>
@@ -110,7 +110,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_8"><h2>Алгоритмы и структуры данных (Java)</h2></a>
@@ -122,7 +122,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_9"><h2>Java: знакомство и как пользоваться базовым API</h2></a>
@@ -134,7 +134,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_10"><h2>Объектно-ориентированное программирование</h2></a>
@@ -146,7 +146,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_11"><h2>Знакомство с Веб-технологиями</h2></a>
@@ -158,7 +158,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_12"><h2>Компьютерные сети</h2></a>
@@ -170,7 +170,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_13"><h2>Исключения в программировании и их обработка</h2></a>
@@ -182,7 +182,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_14"><h2>Продвинутый курс по HTML + CSS</h2></a>
@@ -194,7 +194,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_15"><h2>Продвинутый курс по JavaScript и Node.JS</h2></a>
@@ -206,7 +206,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_16"><h2>Продвинутый курс Laravel (PHP и MySQL)</h2></a>
@@ -218,7 +218,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_17"><h2>Фреймворк React.JS</h2></a>
@@ -245,7 +245,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>Приложение бронирования столиков в сети из трёх ресторанов (Java)</h3></a>
@@ -256,7 +256,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>Приложение для Агентства по поиску вакансий, реализованное через шаблон проектирования "Singleton" (Java)</h3></a>
@@ -267,7 +267,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>Консольное приложение заметок / записной книжки (Python)</h3></a>
@@ -278,7 +278,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>Консольное приложение магазина игрушек (Java)</h3></a>
@@ -289,7 +289,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>Простой и удобный телеграм-бот для продажи товаров и услуг (Python)</h3></a>
@@ -300,7 +300,7 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 <a name="myTag_myTask"><h3>"MyTravel" — система бронирования на основе фреймворка Laravel, разработанная для туристического веб-сайта (PHP)</h3></a>
@@ -311,9 +311,9 @@ This repository preserves coursework, programming exercises, assessment projects
 </dl>
 
 <p align="center">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
-  <img src="https://motoyama.one/mt-content/uploads/2016/08/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
+  <img src="assets/images/image0.gif" alt="">
 </p>
 
 ## <p align="center">🎓ДИПЛОМНЫЕ РАБОТЫ🎓</p>

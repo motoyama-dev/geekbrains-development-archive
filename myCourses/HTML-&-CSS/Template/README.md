@@ -55,8 +55,8 @@
 3. Слушатель проверил работу сайта на разрешении 425 px
 4. Слушатель проверил сайт на валидность
 
-![](https://motoyama.one/mt-content/uploads/2016/08/image0.gif "")
-![](https://motoyama.one/mt-content/uploads/2016/08/image0.gif "")
-![](https://motoyama.one/mt-content/uploads/2016/08/image0.gif "")
+![](../../../assets/images/image0.gif "")
+![](../../../assets/images/image0.gif "")
+![](../../../assets/images/image0.gif "")
 
 #### Web-мастер Дайяван | Мой личный сайт: https://motoyama.one
