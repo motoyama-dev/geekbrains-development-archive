@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://motoyama.one" target="_blank">
-    <img src="https://motoyama.org/mt-content/uploads/2024/06/logo.png" alt="MOTOYAMA" title="MOTOYAMA">
+    <img src="./assets/images/logo.png" alt="MOTOYAMA" title="MOTOYAMA">
   </a>
 </p>
 
